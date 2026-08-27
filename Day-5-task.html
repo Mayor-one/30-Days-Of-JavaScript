@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day-5-task</title>
+</head>
+<body>
+
+    <script>
+
+        const countries = [
+  'Albania',
+  'Bolivia',
+  'Canada',
+  'Denmark',
+  'Ethiopia',
+  'Finland',
+  'Germany',
+  'Hungary',
+  'Ireland',
+  'Japan',
+  'Kenya'
+]
+
+const webTechs = [
+  'HTML',
+  'CSS',
+  'JavaScript',
+  'React',
+  'Redux',
+  'Node',
+  'MongoDB'
+]
+
+// 1. Declare an empty array;
+const emptyArray = [];
+console.log(emptyArray);
+
+// 2. Declare an array with more than 5 number of elements
+const numbers = [10, 20, 30, 40, 50, 60, 70];
+console.log(numbers);
+
+// 3. Find the length of your array
+console.log(numbers.length);
+
+// 4. Get the first item, the middle item and the last item of the array
+const middleIndex = Math.floor(numbers.length / 2);
+
+console.log("First:", numbers[0]);
+console.log("Middle:", numbers[middleIndex]);
+console.log("Last:", numbers[numbers.length - 1]);
+
+// 5. Declare an array called mixedDataTypes, put different data types in the array and find the length of the array. The array size should be greater than 5
+const mixedDataTypes = [
+  "Hello",
+  25,
+  true,
+  null,
+  undefined,
+  { name: "John" },
+  [1, 2, 3]
+];
+
+console.log(mixedDataTypes);
+console.log("Length:", mixedDataTypes.length);
+
+// 6. Declare an array variable name itCompanies and assign initial values Facebook, Google, Microsoft, Apple, IBM, Oracle and Amazon
+
+const itCompanies = [
+  "Facebook",
+  "Google",
+  "Microsoft",
+  "Apple",
+  "IBM",
+  "Oracle",
+  "Amazon"
+];
+
+// 7. Print the array using console.log()
+console.log(itCompanies);
+
+// 8. Print the number of companies in the array
+console.log("Number of companies:", itCompanies.length);
+
+// 9. Print the first company, middle and last company
+const companyMiddleIndex = Math.floor(itCompanies.length / 2);
+
+console.log("First company:", itCompanies[0]);
+console.log("Middle company:", itCompanies[companyMiddleIndex]);
+console.log("Last company:", itCompanies[itCompanies.length - 1]);
+
+// 10. Print out each company
+for (let company of itCompanies) {
+  console.log(company);
+}
+
+// 11. Change each company name to uppercase one by one and print them out
+for (let company of itCompanies) {
+  console.log(company.toUpperCase());
+}
+
+
+    </script>
+    
+</body>
+</html>
