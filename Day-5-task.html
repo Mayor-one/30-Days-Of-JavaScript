@@ -100,6 +100,101 @@ for (let company of itCompanies) {
   console.log(company.toUpperCase());
 }
 
+// 12. Print the array like as a sentence: Facebook, Google, Microsoft, Apple, IBM,Oracle and Amazon are big IT companies.
+console.log(`${itCompanies.slice(0, -1).join(", ")} and ${itCompanies[itCompanies.length - 1]} are big IT companies.`);
+
+// 13. Check if a certain company exists in the itCompanies array. If it exist return the company else return a company is not found
+
+let company = "Google";
+
+if (itCompanies.includes(company)) {
+    console.log(company);
+} else {
+    console.log(`${company} is not found`);
+}
+
+
+// 14. Filter out companies which have more than one 'o' without the filter method
+
+const result = [];
+
+for (let i = 0; i < itCompanies.length; i++) {
+    let count = 0;
+
+    for (let j = 0; j < itCompanies[i].length; j++) {
+        if (itCompanies[i][j].toLowerCase() === "o") {
+            count++;
+        }
+    }
+
+    if (count > 1) {
+        result.push(itCompanies[i]);
+    }
+}
+
+console.log(result);
+
+// 15. Sort the array using sort() method
+
+itCompanies.sort();
+
+console.log(itCompanies);
+
+// 16. Reverse the array using reverse() method
+itCompanies.reverse();
+
+console.log(itCompanies);
+
+// 17. Slice out the first 3 companies from the array
+
+console.log(itCompanies.slice(0, 3));
+
+
+// 18. Slice out the last 3 companies from the array
+
+console.log(itCompanies.slice(-3));
+
+// 19. Slice out the middle IT company or companies from the array
+
+const middle = Math.floor(itCompanies.length / 2);
+
+console.log(itCompanies.slice(middle, middle + 1));
+
+// 20. Remove the first IT company from the array
+
+itCompanies.shift();
+
+console.log(itCompanies);
+
+// 21. Remove the middle IT company or companies from the array
+
+const middle1 = Math.floor(itCompanies.length / 2);
+
+if (itCompanies.length % 2 === 0) {
+    itCompanies.splice(middle - 1, 2);
+} else {
+    itCompanies.splice(middle, 1);
+}
+
+console.log(itCompanies);
+
+
+// 22. Remove the last IT company from the array
+
+itCompanies.pop();
+
+console.log(itCompanies);
+
+
+// 23. Remove all IT companies
+
+itCompanies.length = 0;
+
+console.log(itCompanies);
+
+
+
+
 
     </script>
     

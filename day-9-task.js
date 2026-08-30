@@ -124,3 +124,7 @@ console.log(countryLengths)
 // 8. Use map to square each number
 const squaredNumbers = numbers.map(squareNumber)
 console.log(squaredNumbers)
+
+
+// EXERCISES LEVEL 2
+
